@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #020617
+        );
+
+    min-height: 100vh;
+
+    padding: 30px;
+}
+
+.container {
+
+    width: 100%;
+    max-width: 1400px;
+
+    margin: auto;
+}
+
+h1 {
+
+    text-align: center;
+
+    color: white;
+
+    margin-bottom: 30px;
+
+    font-size: 48px;
+
+    font-weight: bold;
+}
+
+/* CARD */
+
+.card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #081028,
+            #020617
+        );
+
+    border: 2px solid #312e81;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 0 30px rgba(99,102,241,0.2);
+}
+
+.card h2 {
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    font-size: 32px;
+}
+
+/* TEXTAREA */
+
+textarea {
+
+    width: 100%;
+
+    height: 220px;
+
+    background: #0f172a;
+
+    color: white;
+
+    border: 2px solid #4f46e5;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    font-size: 18px;
+
+    resize: none;
+
+    outline: none;
+
+    margin-bottom: 20px;
+}
+
+textarea::placeholder {
+
+    color: #94a3b8;
+}
+
+/* BUTTON */
+
+button {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4338ca,
+            #db2777
+        );
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-bottom: 10px;
+}
+
+button:hover {
+
+    transform: scale(1.02);
+
+    opacity: 0.9;
+}
+
+/* OUTPUT */
+
+pre {
+
+    background: #020617;
+
+    color: #22c55e;
+
+    border: 2px solid #1e293b;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    min-height: 220px;
+
+    overflow-x: auto;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+/* AST */
+
+.ast-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+    gap: 20px;
+}
+
+#astContainer {
+
+    background: #020b24;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    overflow-x: auto;
+
+    min-height: 500px;
+}
+
+/* TREE */
+
+.tree {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 60px;
+}
+
+.tree ul {
+
+    padding-top: 20px;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+}
+
+.tree li {
+
+    list-style-type: none;
+
+    position: relative;
+
+    padding: 40px 20px 0 20px;
+
+    text-align: center;
+}
+
+/* CONNECTORS */
+
+.tree li::before,
+.tree li::after {
+
+    content: '';
+
+    position: absolute;
+
+    top: 0;
+
+    right: 50%;
+
+    border-top: 3px solid #8b5cf6;
+
+    width: 50%;
+
+    height: 40px;
+}
+
+.tree li::after {
+
+    right: auto;
+
+    left: 50%;
+
+    border-left: 3px solid #8b5cf6;
+}
+
+.tree li:only-child::after,
+.tree li:only-child::before {
+
+    display: none;
+}
+
+.tree li:only-child {
+
+    padding-top: 0;
+}
+
+.tree li:first-child::before,
+.tree li:last-child::after {
+
+    border: 0 none;
+}
+
+.tree li:last-child::before {
+
+    border-right: 3px solid #8b5cf6;
+
+    border-radius: 0 10px 0 0;
+}
+
+.tree li:first-child::after {
+
+    border-radius: 10px 0 0 0;
+}
+
+/* NODE */
+
+.tree li div {
+
+    width: 80px;
+
+    height: 80px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7c3aed,
+            #2563eb
+        );
+
+    border: 3px solid #a855f7;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: white;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 25px rgba(168,85,247,0.6);
+
+    transition: 0.3s;
+
+    margin: auto;
+}
+
+.tree li div:hover {
+
+    transform: scale(1.08);
+}
+
+/* EXPRESSION TITLE */
+
+.expression-title {
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}

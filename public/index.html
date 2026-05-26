@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expression Level Optimizing Compiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Expression Level Optimizing Compiler</h1>
+
+    <div class="card">
+        <h2>Input Expressions</h2>
+
+        <textarea id="input" placeholder="Example:
+a = b + c
+x = 2 + 3 * 4
+y = b + c
+z = (b+c)*d"></textarea>
+
+        <button onclick="optimizeCode()">Optimize Code</button>
+    </div>
+
+    <div class="card">
+        <h2>Optimized Output</h2>
+        <pre id="output"></pre>
+    </div>
+<div class="card">
+    <div class="ast-header">
+
+        <h2>Abstract Syntax Tree (AST)</h2>
+
+        <button onclick="generateAST()">
+            Generate AST
+        </button>
+
+    </div>
+
+    <div id="astContainer"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="ast.js"></script>
+
+</body>
+</html>
